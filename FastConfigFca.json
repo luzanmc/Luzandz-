@@ -1,0 +1,20 @@
+{
+  "MainColor": "\u001b[35m",                            // Tím 💜
+  "BotName": "",                               // Tên hiển thị trong console
+  "DeveloperMode": true,                                // Bật chế độ dev – in log chi tiết
+  "LogLevel": "info",                                   // Mức log: debug | info | warn | error
+  "AutoReconnect": true,                                // Tự động reconnect nếu bị disconnect
+  "RestartWhenError": true,                             // Lỗi lớn sẽ tự restart
+  "AutoSaveState": true,                                // Tự lưu appstate khi bị out
+  "OnlineStatus": true,                                 // Set trạng thái “Online” sau khi login
+  "ListenEvents": true,                                 // Luôn lắng nghe tin nhắn
+  "IgnoreSelfListen": true,                             // Không phản hồi tin nhắn chính bot gửi
+  "UseDeprecated": false,                               // Không dùng API cũ (tránh lỗi)
+  "DelayMessage": 0,                                    // Gửi tin nhắn không delay
+  "EncryptPassword": false,                             // Không cần mã hóa mật khẩu (dùng appstate)
+  "LoginByHeadless": false,                             // Không login bằng browser headless
+  "ForceLogin": false,                                  // Không ép login lại nếu có appstate.json
+  "DisableColors": false,                               // Cho phép màu trong console
+  "Proxy": "",                                          // Không dùng proxy
+  "LogMaxSize": 1048576                                 // Giới hạn log console (1MB = 1048576 bytes)
+}
